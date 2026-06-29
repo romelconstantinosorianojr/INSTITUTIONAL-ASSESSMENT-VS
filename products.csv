@@ -1,0 +1,121 @@
+product_id,product_name,category,subcategory,brand,unit_cost,unit_price
+P0001,Kopiko Coffee 250G,Beverages,Coffee,Kopiko,0,75
+P0002,Minute Maid Water Box,Beverages,Water,Minute Maid,54,82
+P0003,Pepsi Water 1.5L,Beverages,Water,Pepsi,62,95
+P0004,C2 Water 1.5L,Beverages,Water,C2,47,59
+P0005,C2 Tea Box,Beverages,Tea,C2,41,57
+P0006,C2 Water 1L,Beverages,Water,C2,22,38
+P0007,Pepsi Soft Drinks 1L,Beverages,Soft Drinks,Pepsi,18,29
+P0008,Nestea Juice 200Ml,Beverages,Juice,Nestea,9,13
+P0009,Minute Maid Juice 1L,Beverages,Juice,Minute Maid,47,73
+P0010,Wilkins Water Pack,Beverages,Water,Wilkins,20,24
+P0011,Minute Maid Coffee 500Ml,Beverages,Coffee,Minute Maid,13,18
+P0012,Minute Maid Water Box,Beverages,Water,Minute Maid,34,58
+P0013,Nestea Tea Pack,Beverages,Tea,Nestea,36,55
+P0014,Nestea Juice 200Ml,Beverages,Juice,Nestea,34,50
+P0015,Coca-Cola Water 1L,Beverages,Water,Coca-Cola,73,92
+P0016,Rebisco Chips 1L,Snacks,Chips,Rebisco,32,46
+P0017,Jack N Jill Chips 500Ml,Snacks,Chips,Jack n Jill,17,22
+P0018,Boy Bawang Chips 250G,Snacks,Chips,Boy Bawang,36,50
+P0019,Ricoa Biscuits 1.5L,Snacks,Biscuits,Ricoa,25,40
+P0020,Boy Bawang Nuts Sachet,Snacks,Nuts,Boy Bawang,29,45
+P0021,Rebisco Biscuits 90G,Snacks,Biscuits,Rebisco,30,40
+P0022,Ricoa Nuts Box,Snacks,Nuts,Ricoa,20,32
+P0023,Cloud 9 Chocolate Pack,Snacks,Chocolate,Cloud 9,24,30
+P0024,Boy Bawang Chips Sachet,Snacks,Chips,Boy Bawang,22,34
+P0025,Ricoa Candy Pack,Snacks,Candy,Ricoa,39,56
+P0026,Rebisco Chocolate 250G,Snacks,Chocolate,Rebisco,0,26
+P0027,Rebisco Nuts 1.5L,Snacks,Nuts,Rebisco,25,42
+P0028,Rebisco Candy Sachet,Snacks,Candy,Rebisco,8,10
+P0029,Rebisco Nuts Box,Snacks,Nuts,Rebisco,16,26
+P0030,Rebisco Biscuits 100G,Snacks,Biscuits,Rebisco,33,42
+P0031,Argentina Canned Goods Box,Groceries,Canned Goods,Argentina,155,255
+P0032,Lucky Me Noodles 1L,Groceries,Noodles,Lucky Me,22,28
+P0033,Argentina Canned Goods 100G,Groceries,Canned Goods,Argentina,132,170
+P0034,Datu Puti Noodles 100G,Groceries,Noodles,Datu Puti,17,26
+P0035,Lucky Me Canned Goods 1.5L,Groceries,Canned Goods,Lucky Me,194,265
+P0036,Del Monte Canned Goods 100G,Groceries,Canned Goods,Del Monte,33,53
+P0037,Sinandomeng Canned Goods 200Ml,Groceries,Canned Goods,Sinandomeng,20,26
+P0038,Sinandomeng Rice Pack,Groceries,Rice,Sinandomeng,49,73
+P0039,Datu Puti Condiments 1L,Groceries,Condiments,Datu Puti,49,62
+P0040,Baguio Oil Noodles 1L,Groceries,Noodles,Baguio Oil,86,105
+P0041,Datu Puti Noodles 100G,Groceries,Noodles,Datu Puti,153,206
+P0042,Lucky Me Rice 1.5L,Groceries,Rice,Lucky Me,178,290
+P0043,Datu Puti Cooking Oil 90G,Groceries,Cooking Oil,Datu Puti,225,308
+P0044,Datu Puti Noodles 500Ml,Groceries,Noodles,Datu Puti,175,264
+P0045,Lucky Me Cooking Oil 250G,Groceries,Cooking Oil,Lucky Me,142,194
+P0046,Head & Shoulders Toothpaste 1.5L,Personal Care,Toothpaste,Head & Shoulders,42,52
+P0047,Head & Shoulders Soap Box,Personal Care,Soap,Head & Shoulders,23,39
+P0048,Colgate Tissue Pack,Personal Care,Tissue,Colgate,77,120
+P0049,Rexona Soap 500Ml,Personal Care,Soap,Rexona,49,82
+P0050,Sunsilk Soap 1L,Personal Care,Soap,Sunsilk,39,52
+P0051,Rexona Deodorant 250G,Personal Care,Deodorant,Rexona,36,48
+P0052,Sanicare Shampoo 100G,Personal Care,Shampoo,Sanicare,52,65
+P0053,Safeguard Shampoo 250G,Personal Care,Shampoo,Safeguard,44,63
+P0054,Colgate Shampoo 1.5L,Personal Care,Shampoo,Colgate,22,34
+P0055,Sanicare Tissue 250G,Personal Care,Tissue,Sanicare,37,56
+P0056,Head & Shoulders Tissue 1L,Personal Care,Tissue,Head & Shoulders,91,117
+P0057,Colgate Shampoo 100G,Personal Care,Shampoo,Colgate,91,114
+P0058,Colgate Shampoo Sachet,Personal Care,Shampoo,Colgate,74,125
+P0059,Head & Shoulders Toothpaste Pack,Personal Care,Toothpaste,Head & Shoulders,34,56
+P0060,Rexona Shampoo Pack,Personal Care,Shampoo,Rexona,39,64
+P0061,Tide Air Care 1.5L,Household,Air Care,Tide,121,170
+P0062,Joy Insecticide Pack,Household,Insecticide,Joy,74,128
+P0063,Ariel Insecticide 500Ml,Household,Insecticide,Ariel,87,129
+P0064,Mr. Clean Insecticide Sachet,Household,Insecticide,Mr. Clean,80,116
+P0065,Ariel Detergent 1.5L,Household,Detergent,Ariel,33,56
+P0066,Tide Air Care 250G,Household,Air Care,Tide,127,161
+P0067,Baygon Cleaning 90G,Household,Cleaning,Baygon,17,25
+P0068,Baygon Dishwashing 1L,Household,Dishwashing,Baygon,25,40
+P0069,Baygon Air Care 250G,Household,Air Care,Baygon,58,82
+P0070,Baygon Insecticide 1.5L,Household,Insecticide,Baygon,79,112
+P0071,Joy Air Care Sachet,Household,Air Care,Joy,38,61
+P0072,Mr. Clean Air Care 100G,Household,Air Care,Mr. Clean,52,84
+P0073,Baygon Insecticide 100G,Household,Insecticide,Baygon,28,48
+P0074,Domex Cleaning 100G,Household,Cleaning,Domex,34,46
+P0075,Domex Air Care Pack,Household,Air Care,Domex,74,94
+P0076,Cdo Ice Cream 1.5L,Frozen & Dairy,Ice Cream,CDO,73,98
+P0077,Magnolia Milk 500Ml,Frozen & Dairy,Milk,Magnolia,70,110
+P0078,Eden Ice Cream 250G,Frozen & Dairy,Ice Cream,Eden,78,118
+P0079,Selecta Butter 1L,Frozen & Dairy,Butter,Selecta,147,215
+P0080,Purefoods Ice Cream 500Ml,Frozen & Dairy,Ice Cream,Purefoods,74,125
+P0081,Selecta Ice Cream 200Ml,Frozen & Dairy,Ice Cream,Selecta,42,58
+P0082,Magnolia Milk 1L,Frozen & Dairy,Milk,Magnolia,22,34
+P0083,Selecta Cheese 1L,Frozen & Dairy,Cheese,Selecta,0,96
+P0084,Eden Ice Cream 500Ml,Frozen & Dairy,Ice Cream,Eden,148,204
+P0085,Cdo Frozen Meat 1.5L,Frozen & Dairy,Frozen Meat,CDO,63,98
+P0086,Eden Frozen Meat Sachet,Frozen & Dairy,Frozen Meat,Eden,41,68
+P0087,Magnolia Frozen Meat Pack,Frozen & Dairy,Frozen Meat,Magnolia,36,51
+P0088,Selecta Frozen Meat 90G,Frozen & Dairy,Frozen Meat,Selecta,97,140
+P0089,Alaska Ice Cream 250G,Frozen & Dairy,Ice Cream,Alaska,54,83
+P0090,Alaska Ice Cream 200Ml,Frozen & Dairy,Ice Cream,Alaska,48,72
+P0091,Green Cross Face Mask 90G,Health & Wellness,Face Mask,Green Cross,0,193
+P0092,Green Cross Vitamins Box,Health & Wellness,Vitamins,Green Cross,134,176
+P0093,Green Cross First Aid 1.5L,Health & Wellness,First Aid,Green Cross,127,218
+P0094,Green Cross Vitamins 100G,Health & Wellness,Vitamins,Green Cross,147,244
+P0095,Green Cross Medicine Sachet,Health & Wellness,Medicine,Green Cross,93,128
+P0096,Biogesic Medicine 1.5L,Health & Wellness,Medicine,Biogesic,139,203
+P0097,Green Cross Vitamins 250G,Health & Wellness,Vitamins,Green Cross,70,108
+P0098,Enervon Medicine 250G,Health & Wellness,Medicine,Enervon,83,105
+P0099,Biogesic Alcohol 1L,Health & Wellness,Alcohol,Biogesic,45,66
+P0100,Bactidol Medicine 200Ml,Health & Wellness,Medicine,Bactidol,139,190
+P0101,Bactidol Vitamins 100G,Health & Wellness,Vitamins,Bactidol,126,197
+P0102,Green Cross Face Mask 90G,Health & Wellness,Face Mask,Green Cross,57,89
+P0103,Green Cross First Aid 250G,Health & Wellness,First Aid,Green Cross,156,198
+P0104,Enervon Alcohol 250G,Health & Wellness,Alcohol,Enervon,201,247
+P0105,Biogesic First Aid Box,Health & Wellness,First Aid,Biogesic,37,50
+P0106,San Miguel Rum 500Ml,Tobacco & Liquor,Rum,San Miguel,207,257
+P0107,Marlboro Beer 500Ml,Tobacco & Liquor,Beer,Marlboro,29,46
+P0108,Ginebra Beer 500Ml,Tobacco & Liquor,Beer,Ginebra,41,56
+P0109,Emperador Beer 1.5L,Tobacco & Liquor,Beer,Emperador,137,226
+P0110,Red Horse Beer 90G,Tobacco & Liquor,Beer,Red Horse,129,212
+P0111,Red Horse Rum 1L,Tobacco & Liquor,Rum,Red Horse,131,212
+P0112,Emperador Rum 1L,Tobacco & Liquor,Rum,Emperador,182,279
+P0113,Ginebra Wine 100G,Tobacco & Liquor,Wine,Ginebra,247,380
+P0114,Red Horse Cigarettes Sachet,Tobacco & Liquor,Cigarettes,Red Horse,155,235
+P0115,Red Horse Gin 90G,Tobacco & Liquor,Gin,Red Horse,57,86
+P0116,Red Horse Gin 500Ml,Tobacco & Liquor,Gin,Red Horse,53,79
+P0117,Emperador Gin 100G,Tobacco & Liquor,Gin,Emperador,132,180
+P0118,San Miguel Wine 500Ml,Tobacco & Liquor,Wine,San Miguel,89,153
+P0119,Emperador Cigarettes 100G,Tobacco & Liquor,Cigarettes,Emperador,223,355
+P0120,Red Horse Wine 100G,Tobacco & Liquor,Wine,Red Horse,173,217
